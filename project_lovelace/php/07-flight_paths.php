@@ -3,7 +3,7 @@
  * 
  * https://projectlovelace.net/problems/flight-paths/
  * 
- * Write a program that takes two input points of latitude and longitude and calcualates the 
+ * Write a program that takes two input points of latitude and longitude and calculates the 
  * distance between the points in kilometers using the haversine formula.
  *
  *  Haversine formula:
