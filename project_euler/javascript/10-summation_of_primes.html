@@ -1,0 +1,42 @@
+<!--
+ * 2026-08-09
+ * Project Euler #10 - Summation of Primes
+ * https://projecteuler.net/problem=10
+ *
+ * The sum of the primes below 10 is 2 + 3 + 5 + 7 = 17
+ * Find the sum of all the primes below two million.
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Summation of Primes</title>
+</head>
+<body>
+
+<script>
+let primesSum = 2;
+for (let i = 3; i < 2000000; i++) {
+    if (isPrime(i)) {
+        primesSum += i;
+    }
+}
+console.log(primesSum);
+
+function isPrime(num) {
+    if (num % 2 === 0) {
+        return false;
+    }
+    for (let i = 3; i < num; i = i + 2) {
+        if (num % i === 0) {
+            return false;
+        }
+    }
+
+    return true;
+}
+</script>
+</body>
+</html>
